@@ -32,9 +32,11 @@ https://www.reduceimages.com/ -- reduce image icon png to size of 23px
 
 ### Connect with me:
 
+[![GitHub Pages Badge](https://img.shields.io/badge/-ammaciel.github.io-181717?style=flat&logo=github&logoColor=white&link=https://ammaciel.github.io/)](https://ammaciel.github.io/)
+
 [![Gmail Badge](https://img.shields.io/badge/-adelinemaciel22@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:adelinemaciel22@gmail.com)](mailto:adelinemaciel22@gmail.com)
 
-[![Linkedin Badge](https://img.shields.io/badge/-Adeline_Marinho_Maciel-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/adelinemarinhomaciel/)](https://www.linkedin.com/in/adelinemarinhomaciel/)
+[![Linkedin Badge](https://img.shields.io/badge/-Adeline_Marinho_Maciel-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTEgMSAwIDAgMSAxIDF2MTRhMSAxIDAgMCAxLTEgMUg1YTEgMSAwIDAgMS0xLTFWNWExIDEgMCAwIDEgMS0xaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzlNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc+&logoColor=white&link=https://www.linkedin.com/in/adelinemarinhomaciel/)](https://www.linkedin.com/in/adelinemarinhomaciel/)
 
 [![Discord Badge](https://img.shields.io/badge/-Adeline_Maciel-7289DA?style=flat&logo=discord&logoColor=white&link=https://discordapp.com/users/920364633200676884)](https://discordapp.com/users/920364633200676884)
 
