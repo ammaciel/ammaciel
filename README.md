@@ -20,7 +20,7 @@ https://b64.io/ -- image to base64
 https://www.reduceimages.com/ -- reduce image icon png to size of 23px
 -->
 
-<h3 align="left">Hello, I'm Adeline! ✨:hand:</h3>
+<h3 align="left">Hello, I'm Adeline! ✨</h3>
 
 ---
 
